@@ -1,20 +1,20 @@
 {
   "symbol": "BTCUSDT",
   "source": "Binance Futures",
-  "collected_at": "2026-11-30T17:59:47.439367+00:00",
-  "published_at": "2026-11-30T18:00:00.481343+00:00",
-  "last_price": 58902.8,
-  "mark_price": 58902.9,
-  "funding_rate": 6.495e-05,
-  "open_interest_btc": 102495.7,
+  "collected_at": "2026-11-30T18:04:52.004089+00:00",
+  "published_at": "2026-11-30T18:05:00.358050+00:00",
+  "last_price": 58642.3,
+  "mark_price": 58644.14669415,
+  "funding_rate": 6.49e-05,
+  "open_interest_btc": 102589.404,
   "candles": {
     "1h": {
-      "close_time": 1796057999999,
-      "open": 58872.3,
-      "high": 59239.4,
-      "low": 58689.9,
-      "close": 58923.7,
-      "volume_btc": 11087.726
+      "close_time": 1796061599999,
+      "open": 58923.8,
+      "high": 59435.0,
+      "low": 58831.3,
+      "close": 58890.7,
+      "volume_btc": 9639.355
     },
     "4h": {
       "close_time": 1796054399999,
@@ -26,17 +26,9 @@
     }
   },
   "version": "2.0",
-  "binance_time_ms": 1796061587000,
+  "binance_time_ms": 1796061891000,
   "history": {
     "1h": [
-      {
-        "close_time": 1795845599999,
-        "open": 59969.5,
-        "high": 59969.5,
-        "low": 59575.4,
-        "close": 59713.0,
-        "volume_btc": 6239.603
-      },
       {
         "close_time": 1795849199999,
         "open": 59713.0,
@@ -508,6 +500,14 @@
         "low": 58689.9,
         "close": 58923.7,
         "volume_btc": 11087.726
+      },
+      {
+        "close_time": 1796061599999,
+        "open": 58923.8,
+        "high": 59435.0,
+        "low": 58831.3,
+        "close": 58890.7,
+        "volume_btc": 9639.355
       }
     ],
     "4h": [
@@ -995,10 +995,10 @@
   },
   "analytics": {
     "1h": {
-      "volume_ratio_20": 1.236,
+      "volume_ratio_20": 1.031,
       "prior_20_high": 60631.5,
       "prior_20_low": 58424.3,
-      "last_closed_candle_time": 1796057999999
+      "last_closed_candle_time": 1796061599999
     },
     "4h": {
       "volume_ratio_20": 2.585,
@@ -1008,7 +1008,7 @@
     }
   },
   "oi_metrics": {
-    "change_1h_pct": 0.34,
-    "change_4h_pct": 3.1861
+    "change_1h_pct": 0.3642,
+    "change_4h_pct": 3.3006
   }
 }
