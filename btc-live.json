@@ -1,12 +1,12 @@
 {
   "symbol": "BTCUSDT",
   "source": "Binance Futures",
-  "collected_at": "2026-12-08T08:49:34.388194+00:00",
-  "published_at": "2026-12-08T08:50:00.338565+00:00",
-  "last_price": 47666.5,
-  "mark_price": 47666.77183658,
-  "funding_rate": 2.313e-05,
-  "open_interest_btc": 111756.431,
+  "collected_at": "2026-12-08T08:54:38.862844+00:00",
+  "published_at": "2026-12-08T08:55:00.320756+00:00",
+  "last_price": 47824.8,
+  "mark_price": 47820.8,
+  "funding_rate": 2.397e-05,
+  "open_interest_btc": 111724.195,
   "candles": {
     "1h": {
       "close_time": 1796716799999,
@@ -26,7 +26,7 @@
     }
   },
   "version": "2.0",
-  "binance_time_ms": 1796719774003,
+  "binance_time_ms": 1796720078000,
   "history": {
     "1h": [
       {
@@ -1008,7 +1008,7 @@
     }
   },
   "oi_metrics": {
-    "change_1h_pct": 0.0449,
-    "change_4h_pct": 0.5197
+    "change_1h_pct": -0.0778,
+    "change_4h_pct": 0.4628
   }
 }
