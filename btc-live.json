@@ -1,42 +1,34 @@
 {
   "symbol": "BTCUSDT",
   "source": "Binance Futures",
-  "collected_at": "2026-12-20T11:59:40.870437+00:00",
-  "published_at": "2026-12-20T12:00:00.552010+00:00",
-  "last_price": 46475.0,
-  "mark_price": 46476.62301449,
-  "funding_rate": 6.03e-05,
-  "open_interest_btc": 112980.286,
+  "collected_at": "2026-12-20T12:04:45.543083+00:00",
+  "published_at": "2026-12-20T12:05:00.429185+00:00",
+  "last_price": 46456.8,
+  "mark_price": 46457.70192029,
+  "funding_rate": 5.267e-05,
+  "open_interest_btc": 112986.969,
   "candles": {
     "1h": {
-      "close_time": 1797764399999,
-      "open": 46449.9,
-      "high": 46462.9,
-      "low": 46229.8,
-      "close": 46364.1,
-      "volume_btc": 4786.911
+      "close_time": 1797767999999,
+      "open": 46364.0,
+      "high": 46532.4,
+      "low": 46320.8,
+      "close": 46475.1,
+      "volume_btc": 4001.454
     },
     "4h": {
-      "close_time": 1797753599999,
-      "open": 46481.0,
-      "high": 46677.7,
-      "low": 46257.4,
-      "close": 46525.0,
-      "volume_btc": 17678.009
+      "close_time": 1797767999999,
+      "open": 46525.0,
+      "high": 46641.9,
+      "low": 46229.8,
+      "close": 46475.1,
+      "volume_btc": 16589.969
     }
   },
   "version": "2.0",
-  "binance_time_ms": 1797767980001,
+  "binance_time_ms": 1797768285000,
   "history": {
     "1h": [
-      {
-        "close_time": 1797551999999,
-        "open": 45716.2,
-        "high": 45725.5,
-        "low": 44488.0,
-        "close": 44820.2,
-        "volume_btc": 22007.755
-      },
       {
         "close_time": 1797555599999,
         "open": 44820.2,
@@ -508,17 +500,17 @@
         "low": 46229.8,
         "close": 46364.1,
         "volume_btc": 4786.911
+      },
+      {
+        "close_time": 1797767999999,
+        "open": 46364.0,
+        "high": 46532.4,
+        "low": 46320.8,
+        "close": 46475.1,
+        "volume_btc": 4001.454
       }
     ],
     "4h": [
-      {
-        "close_time": 1796903999999,
-        "open": 48454.0,
-        "high": 48500.0,
-        "low": 47481.2,
-        "close": 48212.2,
-        "volume_btc": 58442.435
-      },
       {
         "close_time": 1796918399999,
         "open": 48212.2,
@@ -990,25 +982,33 @@
         "low": 46257.4,
         "close": 46525.0,
         "volume_btc": 17678.009
+      },
+      {
+        "close_time": 1797767999999,
+        "open": 46525.0,
+        "high": 46641.9,
+        "low": 46229.8,
+        "close": 46475.1,
+        "volume_btc": 16589.969
       }
     ]
   },
   "analytics": {
     "1h": {
-      "volume_ratio_20": 0.847,
+      "volume_ratio_20": 0.706,
       "prior_20_high": 47437.1,
       "prior_20_low": 46082.1,
-      "last_closed_candle_time": 1797764399999
+      "last_closed_candle_time": 1797767999999
     },
     "4h": {
-      "volume_ratio_20": 0.4,
+      "volume_ratio_20": 0.389,
       "prior_20_high": 47470.6,
-      "prior_20_low": 43694.1,
-      "last_closed_candle_time": 1797753599999
+      "prior_20_low": 43780.0,
+      "last_closed_candle_time": 1797767999999
     }
   },
   "oi_metrics": {
-    "change_1h_pct": -0.1778,
-    "change_4h_pct": -0.0857
+    "change_1h_pct": -0.1656,
+    "change_4h_pct": -0.0813
   }
 }
